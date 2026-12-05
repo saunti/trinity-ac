@@ -1,4 +1,4 @@
- -- should be outdated by now ngl. but idk how else they can improve that shit pc checker
+ -- should be outdated by now ngl. but idk how else they can improve that shit pc checker lol
 # Trinity Bypass Toolkit
 
 > **⚠️ WORK IN PROGRESS — This toolkit is not finished yet. last update: 11/10/26
